@@ -9,5 +9,18 @@ cloudinary.config({
     api_secret: process.env.CLOUDINARY_API_SECRET
 })
 
+//Turkish
+//Japanese
+//Korean
+//Arabic
+//Turkish
+//Italian
+//Dutch
+//Polish
+//Czech
+//Hungarian
+//Romanian
+//Slovak
+
 
 export default cloudinary
