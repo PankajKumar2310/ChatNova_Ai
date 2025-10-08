@@ -61,6 +61,19 @@ const ProfilePage = () => {
                             <option>Spanish</option>
                             <option>French</option>
                             <option>German</option>
+                            <option>Portuguese</option>
+                            <option>Russian</option>
+                            <option>Japanese</option>
+                            <option>Korean</option>
+                            <option>Arabic</option>
+                            <option>Turkish</option>
+                            <option>Italian</option>
+                            <option>Dutch</option>
+                            <option>Polish</option>
+                            <option>Czech</option>
+                            <option>Hungarian</option>
+                            <option>Romanian</option>
+                            <option>Slovak</option>
                         </select>
 
                     </div>
