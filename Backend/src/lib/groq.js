@@ -7,7 +7,7 @@ const client = new Groq({
     apiKey: process.env['GROQ_API_KEY'], // This is the default and can be omitted
 });
 
-
+//groq-sdk
 
 
 export async function Translation(text, lang) {
